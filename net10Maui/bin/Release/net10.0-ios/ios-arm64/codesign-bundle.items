@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_CodesignBundle Include="net10Maui.app">
+      <EnableCodeSigning>true</EnableCodeSigning>
+      <CodesignSigningKey>383AAA284724A5ED1C971D537D9D9228FD87FAEF</CodesignSigningKey>
+      <CodesignEntitlements>/Users/reinierasberg/net10iosrelease/net10Maui/obj/Release/net10.0-ios/ios-arm64/Entitlements.xcent</CodesignEntitlements>
+      <CodesignUseSecureTimestamp></CodesignUseSecureTimestamp>
+      <CodesignAllocate>/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/codesign_allocate</CodesignAllocate>
+      <CodesignExtraArgs></CodesignExtraArgs>
+      <CodesignResourceRules></CodesignResourceRules>
+      <CodesignDisableTimestamp>false</CodesignDisableTimestamp>
+      <CodesignKeychain></CodesignKeychain>
+      <CodesignUseHardenedRuntime></CodesignUseHardenedRuntime>
+      <SourceProjectPath>/Users/reinierasberg/net10iosrelease/net10Maui</SourceProjectPath>
+    </_CodesignBundle>
+  </ItemGroup>
+</Project>
